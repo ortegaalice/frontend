@@ -1,0 +1,55 @@
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    color: #000;
+    transition: 0.3s;
+}
+
+.container {
+    width: 400px;
+    margin: auto;
+    text-align: center;
+}
+
+input {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+button {
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#erro {
+    color: red;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+/* BOTÃO REMOVER */
+.remove {
+    background: red;
+    color: white;
+    border: none;
+    margin-top: 5px;
+}
+
+/* MODO ESCURO */
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .card {
+    background-color: #1e1e1e;
+}
